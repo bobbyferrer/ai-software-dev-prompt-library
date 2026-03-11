@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Software Dev Prompt Library</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <section class="hero">
+        <div class="eyebrow">Cascade AI • Copy-ready prompt library</div>
+        <h1>AI-Powered Software Development Prompt Library</h1>
+        <p class="sub">
+          A clean prompt portal for Exercises 1 to 5, including later Grocerific
+          phases and recovery prompts. Participants can search, open a prompt,
+          and copy it directly into Cascade without retyping.
+        </p>
+        <div class="toolbar">
+          <input
+            id="search"
+            type="text"
+            placeholder="Search prompt title, phase, or keyword..."
+          />
+          <select id="phaseFilter">
+            <option value="all">All exercises and phases</option>
+            <option value="Exercise 1">Exercise 1</option>
+            <option value="Exercise 3">Exercise 3</option>
+            <option value="Exercise 4">Exercise 4</option>
+            <option value="Exercise 5 Phase 1">Exercise 5 Phase 1</option>
+            <option value="Exercise 5 Phase 2">Exercise 5 Phase 2</option>
+            <option value="Exercise 5 Phase 3">Exercise 5 Phase 3</option>
+            <option value="Exercise 5 Phase 4">Exercise 5 Phase 4</option>
+            <option value="Exercise 5 Phase 5">Exercise 5 Phase 5</option>
+            <option value="Exercise 5 Phase 6">Exercise 5 Phase 6</option>
+          </select>
+        </div>
+        <div class="note">
+          Tip: click <strong>Copy Prompt</strong> to try automatic copy. If your
+          browser blocks clipboard access, the page now opens a manual copy box
+          and selects the full prompt so you can press <strong>Cmd + C</strong>.
+        </div>
+      </section>
+
+      <div id="list" class="grid"></div>
+      <div id="empty" class="empty" style="display: none">
+        No prompts matched your search.
+      </div>
+
+      <div class="footer-note">
+        This prompt library contains the guided prompts used in the AI-Powered
+        Software Development training exercises. Participants can copy prompts
+        directly into Cascade AI while following the steps in the Training
+        Exercise Manual. Use these prompts as a starting point and experiment
+        with improving them as you build new features throughout the course.
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
